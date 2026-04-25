@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.vite/
+.idea/
+.vscode/
+
+# Project-local artifacts
+public/**/*.zip
+
+# We only use FBX from asset packs; ignore Blender/OBJ source files
+public/**/*.blend
+public/**/*.blend1
+public/**/*.obj
+public/**/*.mtl
+public/**/Blends/
+public/**/OBJ/
+
+# Lockfile is committed; keep it
+!package-lock.json
